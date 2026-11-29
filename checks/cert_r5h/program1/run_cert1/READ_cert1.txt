@@ -1,0 +1,100 @@
+CERTIFIED ZERO COUNT, program cert1, tag cert1: started 2026-11-28 22:23:44, written 2026-11-28 22:31:25 (wall 461 s)
+Code: core fe37ffab3769bca01d27b37fc450b566c049744ea2c89daa6c8d04762b7d20ac, tests 3db3afa2e1245415683f6760e4eedaccc2846693dfb9eef90f2559cc1328b1f4, driver 8e554bfc6933923f1a7cd16d73a1c3eac10337ecc2d1904758d50f8ef5fef335; python 3.14.5, mpmath 1.3.0 (python backend)
+  every task named this core and these tests: True (233 of 233 tasks); the files the same at the end: True
+Criteria: BUILD_RECORD_certified_2026-11-27.md section 2 (stamped 2026-11-27 18:49:35 EST; not edited since).
+Scope of every certified count: the zeros of Phi as the infinite series (every term; the terms past N bounded rigorously, section 3), at the exact decimal row label p (5.05 means 505/100), inside the paper's box. The measured counts were computed with the sum to n = 200 (the 10-25 map) or n = 280 (the 30-digit rerun) at the nearest double to p, which is about 2e-16 from the decimal on the 40 rows ending in .01, .05, .95 or .99 and equal to it on the other 37.
+What the proof rests on (trusted, not proven here): exact Python integers; mpmath 1.3.0 at 320 bits returning exp, log 2 and pi within relative 2^-300, and cos and sin within absolute 2^-300, of the true values (each is widened by 2^-298 before use; mpmath's interval exp is not always rounded outward, so its direction is not relied on; the worst exp error measured was relative 2^-331); mpmath's interval add, subtract, multiply and divide rounding outward (each computes the exact result, or keeps a sticky bit, then rounds in the stated direction; read in its source); and this program being right, which two checkers read and the batteries test. No second library has re-checked these rows yet (step 4).
+
+MUST-PASS
+  MP1 tail battery: PASS (4928 checks, 0 violations; smallest bound / true tail 1.017)
+  MP2 inclusion battery: PASS (42244 checks, 0 misses)
+  MP3 known answers and negatives: PASS (KA1 three zeros, one pole per cell PASS; KA2 one term of Phi (n = 6, p = 5/2) PASS; KA3 an exponential, two zeros PASS; KA4 a zero, an exponential zero and a pole together PASS; KA5 every quadrant change at a corner (the corner steps carry the whole winding) PASS; an edge along y = 0 through the zero 1/4 refuses PASS; an edge along x = 1/4 through the zero 1/4 refuses PASS; Phi, p = 3: an edge along the real axis through its real zero refuses PASS; a cell boundary through a zero: the grid is not certified PASS; Phi, p = -3.05: a box at u = 1 + i (no zero) fails PASS; KA1: a box at 0.4 - 0.4i (no zero) fails PASS; a box holding two zeros 1/1000 apart, centred at their midpoint, fails PASS; a box holding two zeros 1/1000 apart, centred off their midpoint (f' not 0 there), fails PASS; control: a box of half-width 2^-14 round one of them succeeds PASS; a box centred on a double zero fails PASS; a box holding a double zero, centred 1/100000 off it, fails PASS; a Krawczyk box of half-width 1 unit refuses without an exception PASS; a Krawczyk box whose Y is 0 is refused (the proof needs Y nonzero) PASS; a cell holding two zeros with one listed is not certified PASS; an undecided pole leaves its cell not certified PASS)
+  MP4 exactness, the smoke row byte-equal to the staged smoke row: PASS (44082 bytes here, 44082 bytes in the staged smoke row)
+  MP5 the criteria applied as written to every row: PASS (each row's verdict against a second reading of criteria 1 to 4 from its row file, with criterion 6 and the box; every NOT CERTIFIED row with its reasons; every row listed once)
+  Crisis first: not applicable (a math job; no reply to any person)
+
+READ-AND-REPORT
+  rows CERTIFIED 77, NOT CERTIFIED 0 (of which not run 0, by the cap 0), of 77
+  CERTIFIED rows whose certified count differs from the measured count: 0
+  worst worker peak working set 34.3 MiB; stopped by the cap: False
+
+  p        verdict         certified  measured  winding  poles (10-25)  zeros boxed  cells     N max  depth  J16/32/64     wall s
+  -3.05    CERTIFIED       57         57        7        50 (50)        57 of 57     55 of 55  112    6      1332/232/8    19.34
+  -3.01    CERTIFIED       57         57        7        50 (50)        57 of 57     55 of 55  112    6      1332/232/8    19.16
+  -3.0     CERTIFIED       56         56        7        49 (49)        56 of 56     55 of 55  112    6      1332/232/8    19.67
+  -2.99    CERTIFIED       61         61        6        55 (55)        61 of 61     60 of 60  112    6      1462/234/8    20.27
+  -2.95    CERTIFIED       61         61        6        55 (55)        61 of 61     60 of 60  112    6      1462/234/8    20.16
+  -2.75    CERTIFIED       61         61        6        55 (55)        61 of 61     60 of 60  112    6      1460/234/10   20.78
+  -2.5     CERTIFIED       61         61        6        55 (55)        61 of 61     60 of 60  112    6      1460/232/12   21.04
+  -2.25    CERTIFIED       61         61        6        55 (55)        61 of 61     60 of 60  112    6      1460/232/12   21.01
+  -2.05    CERTIFIED       61         61        6        55 (55)        61 of 61     60 of 60  112    6      1458/234/12   21.27
+  -2.01    CERTIFIED       61         61        6        55 (55)        61 of 61     60 of 60  112    6      1458/234/12   20.93
+  -2.0     CERTIFIED       61         61        6        55 (55)        61 of 61     60 of 60  112    6      1458/234/12   21.23
+  -1.99    CERTIFIED       67         67        7        60 (60)        67 of 67     65 of 65  112    6      1588/236/12   22.3
+  -1.95    CERTIFIED       67         67        7        60 (60)        67 of 67     65 of 65  112    6      1586/238/12   22.38
+  -1.75    CERTIFIED       67         67        7        60 (60)        67 of 67     65 of 65  116    6      1586/238/12   22.18
+  -1.5     CERTIFIED       67         67        7        60 (60)        67 of 67     65 of 65  116    6      1584/240/12   22.7
+  -1.25    CERTIFIED       67         67        7        60 (60)        67 of 67     65 of 65  116    6      1586/238/12   22.58
+  -1.05    CERTIFIED       67         67        7        60 (60)        67 of 67     65 of 65  116    6      1586/236/14   22.72
+  -1.01    CERTIFIED       67         67        7        60 (60)        67 of 67     65 of 65  116    6      1584/238/14   22.95
+  -1.0     CERTIFIED       67         67        7        60 (60)        67 of 67     65 of 65  116    6      1584/238/14   22.94
+  -0.99    CERTIFIED       72         72        7        65 (65)        72 of 72     70 of 70  116    6      1716/238/14   23.66
+  -0.95    CERTIFIED       72         72        7        65 (65)        72 of 72     70 of 70  116    6      1714/240/14   23.95
+  -0.75    CERTIFIED       72         72        7        65 (65)        72 of 72     70 of 70  116    6      1712/242/14   23.96
+  -0.5     CERTIFIED       72         72        7        65 (65)        72 of 72     70 of 70  116    6      1708/246/14   24.31
+  -0.25    CERTIFIED       72         72        7        65 (65)        72 of 72     70 of 70  116    6      1700/252/16   24.07
+  -0.05    CERTIFIED       72         72        7        65 (65)        72 of 72     70 of 70  120    6      1702/248/18   24.63
+  -0.01    CERTIFIED       72         72        7        65 (65)        72 of 72     70 of 70  120    6      1700/250/18   24.51
+  0.0      CERTIFIED       72         72        7        65 (65)        72 of 72     70 of 70  120    6      1700/250/18   24.72
+  0.01     CERTIFIED       78         78        8        70 (70)        78 of 78     75 of 75  120    6      1832/250/18   25.54
+  0.05     CERTIFIED       78         78        8        70 (70)        78 of 78     75 of 75  120    6      1828/254/18   25.82
+  0.25     CERTIFIED       78         78        8        70 (70)        78 of 78     75 of 75  120    6      1822/254/24   25.82
+  0.5      CERTIFIED       78         78        8        70 (70)        78 of 78     75 of 75  120    6      1820/256/24   26.23
+  0.75     CERTIFIED       78         78        8        70 (70)        78 of 78     75 of 75  120    6      1818/258/24   26.07
+  0.95     CERTIFIED       78         78        8        70 (70)        78 of 78     75 of 75  120    6      1816/260/24   26.18
+  0.99     CERTIFIED       78         78        8        70 (70)        78 of 78     75 of 75  120    6      1816/260/24   26.4
+  1.0      CERTIFIED       77         77        8        69 (69)        77 of 77     75 of 75  120    6      1814/262/24   26.69
+  1.01     CERTIFIED       84         84        9        75 (75)        84 of 84     80 of 80  120    6      1944/264/24   27.64
+  1.05     CERTIFIED       84         84        9        75 (75)        84 of 84     80 of 80  120    6      1944/264/24   27.52
+  1.25     CERTIFIED       82         82        7        75 (75)        82 of 82     80 of 80  120    6      1944/262/26   27.75
+  1.5      CERTIFIED       82         82        7        75 (75)        82 of 82     80 of 80  124    6      1946/262/28   28.11
+  1.75     CERTIFIED       82         82        7        75 (75)        82 of 82     80 of 80  124    6      1934/270/28   28.28
+  1.95     CERTIFIED       82         82        7        75 (75)        82 of 82     80 of 80  124    6      1932/268/32   28.66
+  1.99     CERTIFIED       82         82        7        75 (75)        82 of 82     80 of 80  124    6      1928/272/32   28.67
+  2.0      CERTIFIED       82         82        7        75 (75)        82 of 82     80 of 80  124    6      1928/272/32   28.34
+  2.01     CERTIFIED       88         88        8        80 (80)        88 of 88     85 of 85  124    6      2056/276/32   29.99
+  2.05     CERTIFIED       88         88        8        80 (80)        88 of 88     85 of 85  124    6      2052/280/32   30.21
+  2.25     CERTIFIED       88         88        8        80 (80)        88 of 88     85 of 85  124    6      2040/292/32   30.68
+  2.5      CERTIFIED       88         88        8        80 (80)        88 of 88     85 of 85  124    6      2030/300/34   30.49
+  2.75     CERTIFIED       88         88        8        80 (80)        88 of 88     85 of 85  124    6      2022/308/34   30.9
+  2.95     CERTIFIED       88         88        8        80 (80)        88 of 88     85 of 85  124    6      2012/318/34   31.17
+  2.99     CERTIFIED       88         88        8        80 (80)        88 of 88     85 of 85  124    6      2004/326/34   30.68
+  3.0      CERTIFIED       75         75        8        67 (67)        75 of 75     85 of 85  128    6      1990/340/34   31.12
+  3.01     CERTIFIED       91         91        6        85 (85)        91 of 91     90 of 90  128    6      2122/340/34   32.0
+  3.05     CERTIFIED       91         91        6        85 (85)        91 of 91     90 of 90  128    6      2134/328/34   31.72
+  3.25     CERTIFIED       91         91        6        85 (85)        91 of 91     90 of 90  128    6      2132/330/34   32.86
+  3.5      CERTIFIED       91         91        6        85 (85)        91 of 91     90 of 90  128    6      2128/332/36   32.72
+  3.75     CERTIFIED       91         91        6        85 (85)        91 of 91     90 of 90  128    6      2114/340/42   32.97
+  3.95     CERTIFIED       91         91        6        85 (85)        91 of 91     90 of 90  128    6      2108/348/44   33.46
+  3.99     CERTIFIED       91         91        6        85 (85)        91 of 91     90 of 90  128    6      2098/354/44   33.76
+  4.0      CERTIFIED       78         78        6        72 (72)        78 of 78     90 of 90  128    6      2086/366/44   33.62
+  4.01     CERTIFIED       96         96        6        90 (90)        96 of 96     95 of 95  128    6      2212/372/44   36.02
+  4.05     CERTIFIED       96         96        6        90 (90)        96 of 96     95 of 95  128    6      2216/368/44   35.91
+  4.25     CERTIFIED       96         96        6        90 (90)        96 of 96     95 of 95  128    6      2222/362/44   34.79
+  4.5      CERTIFIED       96         96        6        90 (90)        96 of 96     95 of 95  132    6      2210/372/46   35.83
+  4.75     CERTIFIED       96         96        6        90 (90)        96 of 96     95 of 95  132    6      2202/382/48   35.88
+  4.95     CERTIFIED       96         96        6        90 (90)        96 of 96     95 of 95  132    6      2192/386/50   35.73
+  4.99     CERTIFIED       96         96        6        90 (90)        96 of 96     95 of 95  132    6      2186/392/50   36.13
+  5.0      CERTIFIED       83         83        6        77 (77)        83 of 83     95 of 95  132    6      2180/398/50   36.21
+  5.01     CERTIFIED       103        103       8        95 (95)        103 of 103   100 of 100 132    6      2300/410/50   38.88
+  5.05     CERTIFIED       103        103       8        95 (95)        103 of 103   100 of 100 132    6      2306/404/50   38.91
+  5.25     CERTIFIED       101        101       6        95 (95)        101 of 101   100 of 100 132    6      2312/396/52   39.21
+  5.5      CERTIFIED       101        101       6        95 (95)        101 of 101   100 of 100 132    6      2304/398/58   40.06
+  5.75     CERTIFIED       101        101       6        95 (95)        101 of 101   100 of 100 132    6      2294/404/62   39.54
+  5.95     CERTIFIED       101        101       6        95 (95)        101 of 101   100 of 100 136    6      2270/426/64   40.04
+  5.99     CERTIFIED       101        101       6        95 (95)        101 of 101   100 of 100 136    6      2258/438/64   40.53
+  6.0      CERTIFIED       88         88        6        82 (82)        88 of 88     100 of 100 136    6      2264/432/64   40.07
+  6.01     CERTIFIED       108        108       8        100 (100)      108 of 108   105 of 105 136    6      2382/446/64   41.73
+  6.05     CERTIFIED       108        108       8        100 (100)      108 of 108   105 of 105 136    6      2386/440/66   42.33
+
+A CERTIFIED row: its zero count (the infinite series at the exact decimal p) is proven by certified computation, on the base named above, and each zero it located sits inside a proven box. A NOT CERTIFIED row keeps its measured count, marked measured.

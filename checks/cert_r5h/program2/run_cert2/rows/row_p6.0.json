@@ -1,0 +1,2617 @@
+{
+ "N0": 18,
+ "box_walk_stats": {
+  "deg_hist": {
+   "12": 262,
+   "16": 136,
+   "20": 34,
+   "24": 8
+  },
+  "max_N": 220,
+  "max_patch_depth": 9,
+  "max_piece_depth": 0,
+  "patches": 440,
+  "pieces": 2640,
+  "point_evals": 3084,
+  "taylors": 440
+ },
+ "box_winding": 6,
+ "cells": [
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 0,
+   "j": 0,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    18,
+    -2
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 0,
+   "j": 1,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    18,
+    -1
+   ]
+  },
+  {
+   "P": 0,
+   "W": 0,
+   "certified": true,
+   "count": 0,
+   "i": 0,
+   "j": 2,
+   "n_boxes": 0,
+   "pole": "absent",
+   "pole_why": "exact rational Q_n = 0",
+   "reasons": [],
+   "site": [
+    18,
+    0
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 0,
+   "j": 3,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    18,
+    1
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 0,
+   "j": 4,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    18,
+    2
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 1,
+   "j": 0,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    17,
+    -2
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 1,
+   "j": 1,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    17,
+    -1
+   ]
+  },
+  {
+   "P": 0,
+   "W": 1,
+   "certified": true,
+   "count": 1,
+   "i": 1,
+   "j": 2,
+   "n_boxes": 1,
+   "pole": "absent",
+   "pole_why": "exact rational Q_n = 0",
+   "reasons": [],
+   "site": [
+    17,
+    0
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 1,
+   "j": 3,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    17,
+    1
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 1,
+   "j": 4,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    17,
+    2
+   ]
+  },
+  {
+   "P": 1,
+   "W": -1,
+   "certified": true,
+   "count": 0,
+   "i": 2,
+   "j": 0,
+   "n_boxes": 0,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    16,
+    -2
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 2,
+   "j": 1,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    16,
+    -1
+   ]
+  },
+  {
+   "P": 0,
+   "W": 1,
+   "certified": true,
+   "count": 1,
+   "i": 2,
+   "j": 2,
+   "n_boxes": 1,
+   "pole": "absent",
+   "pole_why": "exact rational Q_n = 0",
+   "reasons": [],
+   "site": [
+    16,
+    0
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 2,
+   "j": 3,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    16,
+    1
+   ]
+  },
+  {
+   "P": 1,
+   "W": -1,
+   "certified": true,
+   "count": 0,
+   "i": 2,
+   "j": 4,
+   "n_boxes": 0,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    16,
+    2
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 3,
+   "j": 0,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    15,
+    -2
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 3,
+   "j": 1,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    15,
+    -1
+   ]
+  },
+  {
+   "P": 0,
+   "W": 1,
+   "certified": true,
+   "count": 1,
+   "i": 3,
+   "j": 2,
+   "n_boxes": 1,
+   "pole": "absent",
+   "pole_why": "exact rational Q_n = 0",
+   "reasons": [],
+   "site": [
+    15,
+    0
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 3,
+   "j": 3,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    15,
+    1
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 3,
+   "j": 4,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    15,
+    2
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 4,
+   "j": 0,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    14,
+    -2
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 4,
+   "j": 1,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    14,
+    -1
+   ]
+  },
+  {
+   "P": 0,
+   "W": 1,
+   "certified": true,
+   "count": 1,
+   "i": 4,
+   "j": 2,
+   "n_boxes": 1,
+   "pole": "absent",
+   "pole_why": "exact rational Q_n = 0",
+   "reasons": [],
+   "site": [
+    14,
+    0
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 4,
+   "j": 3,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    14,
+    1
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 4,
+   "j": 4,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    14,
+    2
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 5,
+   "j": 0,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    13,
+    -2
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 5,
+   "j": 1,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    13,
+    -1
+   ]
+  },
+  {
+   "P": 0,
+   "W": 1,
+   "certified": true,
+   "count": 1,
+   "i": 5,
+   "j": 2,
+   "n_boxes": 1,
+   "pole": "absent",
+   "pole_why": "exact rational Q_n = 0",
+   "reasons": [],
+   "site": [
+    13,
+    0
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 5,
+   "j": 3,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    13,
+    1
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 5,
+   "j": 4,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    13,
+    2
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 6,
+   "j": 0,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    12,
+    -2
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 6,
+   "j": 1,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    12,
+    -1
+   ]
+  },
+  {
+   "P": 0,
+   "W": 0,
+   "certified": true,
+   "count": 0,
+   "i": 6,
+   "j": 2,
+   "n_boxes": 0,
+   "pole": "absent",
+   "pole_why": "exact rational Q_n = 0",
+   "reasons": [],
+   "site": [
+    12,
+    0
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 6,
+   "j": 3,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    12,
+    1
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 6,
+   "j": 4,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    12,
+    2
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 7,
+   "j": 0,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    11,
+    -2
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 7,
+   "j": 1,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    11,
+    -1
+   ]
+  },
+  {
+   "P": 0,
+   "W": 1,
+   "certified": true,
+   "count": 1,
+   "i": 7,
+   "j": 2,
+   "n_boxes": 1,
+   "pole": "absent",
+   "pole_why": "exact rational Q_n = 0",
+   "reasons": [],
+   "site": [
+    11,
+    0
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 7,
+   "j": 3,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    11,
+    1
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 7,
+   "j": 4,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    11,
+    2
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 8,
+   "j": 0,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    10,
+    -2
+   ]
+  },
+  {
+   "P": 1,
+   "W": -1,
+   "certified": true,
+   "count": 0,
+   "i": 8,
+   "j": 1,
+   "n_boxes": 0,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    10,
+    -1
+   ]
+  },
+  {
+   "P": 0,
+   "W": 1,
+   "certified": true,
+   "count": 1,
+   "i": 8,
+   "j": 2,
+   "n_boxes": 1,
+   "pole": "absent",
+   "pole_why": "exact rational Q_n = 0",
+   "reasons": [],
+   "site": [
+    10,
+    0
+   ]
+  },
+  {
+   "P": 1,
+   "W": -1,
+   "certified": true,
+   "count": 0,
+   "i": 8,
+   "j": 3,
+   "n_boxes": 0,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    10,
+    1
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 8,
+   "j": 4,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    10,
+    2
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 9,
+   "j": 0,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    9,
+    -2
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 9,
+   "j": 1,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    9,
+    -1
+   ]
+  },
+  {
+   "P": 0,
+   "W": 1,
+   "certified": true,
+   "count": 1,
+   "i": 9,
+   "j": 2,
+   "n_boxes": 1,
+   "pole": "absent",
+   "pole_why": "exact rational Q_n = 0",
+   "reasons": [],
+   "site": [
+    9,
+    0
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 9,
+   "j": 3,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    9,
+    1
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 9,
+   "j": 4,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    9,
+    2
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 10,
+   "j": 0,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    8,
+    -2
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 10,
+   "j": 1,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    8,
+    -1
+   ]
+  },
+  {
+   "P": 0,
+   "W": 0,
+   "certified": true,
+   "count": 0,
+   "i": 10,
+   "j": 2,
+   "n_boxes": 0,
+   "pole": "absent",
+   "pole_why": "exact rational Q_n = 0",
+   "reasons": [],
+   "site": [
+    8,
+    0
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 10,
+   "j": 3,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    8,
+    1
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 10,
+   "j": 4,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    8,
+    2
+   ]
+  },
+  {
+   "P": 1,
+   "W": -1,
+   "certified": true,
+   "count": 0,
+   "i": 11,
+   "j": 0,
+   "n_boxes": 0,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    7,
+    -2
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 11,
+   "j": 1,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    7,
+    -1
+   ]
+  },
+  {
+   "P": 0,
+   "W": 1,
+   "certified": true,
+   "count": 1,
+   "i": 11,
+   "j": 2,
+   "n_boxes": 1,
+   "pole": "absent",
+   "pole_why": "exact rational Q_n = 0",
+   "reasons": [],
+   "site": [
+    7,
+    0
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 11,
+   "j": 3,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    7,
+    1
+   ]
+  },
+  {
+   "P": 1,
+   "W": -1,
+   "certified": true,
+   "count": 0,
+   "i": 11,
+   "j": 4,
+   "n_boxes": 0,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    7,
+    2
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 12,
+   "j": 0,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    6,
+    -2
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 12,
+   "j": 1,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    6,
+    -1
+   ]
+  },
+  {
+   "P": 0,
+   "W": 0,
+   "certified": true,
+   "count": 0,
+   "i": 12,
+   "j": 2,
+   "n_boxes": 0,
+   "pole": "absent",
+   "pole_why": "exact rational Q_n = 0",
+   "reasons": [],
+   "site": [
+    6,
+    0
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 12,
+   "j": 3,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    6,
+    1
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 12,
+   "j": 4,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    6,
+    2
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 13,
+   "j": 0,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    5,
+    -2
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 13,
+   "j": 1,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    5,
+    -1
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 13,
+   "j": 2,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "exact rational Q_n nonzero",
+   "reasons": [],
+   "site": [
+    5,
+    0
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 13,
+   "j": 3,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    5,
+    1
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 13,
+   "j": 4,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    5,
+    2
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 14,
+   "j": 0,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    4,
+    -2
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 14,
+   "j": 1,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    4,
+    -1
+   ]
+  },
+  {
+   "P": 1,
+   "W": -1,
+   "certified": true,
+   "count": 0,
+   "i": 14,
+   "j": 2,
+   "n_boxes": 0,
+   "pole": "present",
+   "pole_why": "exact rational Q_n nonzero",
+   "reasons": [],
+   "site": [
+    4,
+    0
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 14,
+   "j": 3,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    4,
+    1
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 14,
+   "j": 4,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    4,
+    2
+   ]
+  },
+  {
+   "P": 1,
+   "W": 1,
+   "certified": true,
+   "count": 2,
+   "i": 15,
+   "j": 0,
+   "n_boxes": 2,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    3,
+    -2
+   ]
+  },
+  {
+   "P": 1,
+   "W": -1,
+   "certified": true,
+   "count": 0,
+   "i": 15,
+   "j": 1,
+   "n_boxes": 0,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    3,
+    -1
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 15,
+   "j": 2,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "exact rational Q_n nonzero",
+   "reasons": [],
+   "site": [
+    3,
+    0
+   ]
+  },
+  {
+   "P": 1,
+   "W": -1,
+   "certified": true,
+   "count": 0,
+   "i": 15,
+   "j": 3,
+   "n_boxes": 0,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    3,
+    1
+   ]
+  },
+  {
+   "P": 1,
+   "W": 1,
+   "certified": true,
+   "count": 2,
+   "i": 15,
+   "j": 4,
+   "n_boxes": 2,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    3,
+    2
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 16,
+   "j": 0,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    2,
+    -2
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 16,
+   "j": 1,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    2,
+    -1
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 16,
+   "j": 2,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "exact rational Q_n nonzero",
+   "reasons": [],
+   "site": [
+    2,
+    0
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 16,
+   "j": 3,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    2,
+    1
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 16,
+   "j": 4,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    2,
+    2
+   ]
+  },
+  {
+   "P": 1,
+   "W": 1,
+   "certified": true,
+   "count": 2,
+   "i": 17,
+   "j": 0,
+   "n_boxes": 2,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    1,
+    -2
+   ]
+  },
+  {
+   "P": 1,
+   "W": 1,
+   "certified": true,
+   "count": 2,
+   "i": 17,
+   "j": 1,
+   "n_boxes": 2,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    1,
+    -1
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 17,
+   "j": 2,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "exact rational Q_n nonzero",
+   "reasons": [],
+   "site": [
+    1,
+    0
+   ]
+  },
+  {
+   "P": 1,
+   "W": 1,
+   "certified": true,
+   "count": 2,
+   "i": 17,
+   "j": 3,
+   "n_boxes": 2,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    1,
+    1
+   ]
+  },
+  {
+   "P": 1,
+   "W": 1,
+   "certified": true,
+   "count": 2,
+   "i": 17,
+   "j": 4,
+   "n_boxes": 2,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    1,
+    2
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 18,
+   "j": 0,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    0,
+    -2
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 18,
+   "j": 1,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    0,
+    -1
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 18,
+   "j": 2,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "exact rational Q_n nonzero",
+   "reasons": [],
+   "site": [
+    0,
+    0
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 18,
+   "j": 3,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    0,
+    1
+   ]
+  },
+  {
+   "P": 1,
+   "W": 0,
+   "certified": true,
+   "count": 1,
+   "i": 18,
+   "j": 4,
+   "n_boxes": 1,
+   "pole": "present",
+   "pole_why": "the ball for Q_n excludes 0",
+   "reasons": [],
+   "site": [
+    0,
+    2
+   ]
+  },
+  {
+   "P": 0,
+   "W": 0,
+   "certified": true,
+   "count": 0,
+   "i": 19,
+   "j": 0,
+   "n_boxes": 0,
+   "pole": "none",
+   "pole_why": "",
+   "reasons": [],
+   "site": null
+  },
+  {
+   "P": 0,
+   "W": 0,
+   "certified": true,
+   "count": 0,
+   "i": 19,
+   "j": 1,
+   "n_boxes": 0,
+   "pole": "none",
+   "pole_why": "",
+   "reasons": [],
+   "site": null
+  },
+  {
+   "P": 0,
+   "W": 0,
+   "certified": true,
+   "count": 0,
+   "i": 19,
+   "j": 2,
+   "n_boxes": 0,
+   "pole": "none",
+   "pole_why": "",
+   "reasons": [],
+   "site": null
+  },
+  {
+   "P": 0,
+   "W": 0,
+   "certified": true,
+   "count": 0,
+   "i": 19,
+   "j": 3,
+   "n_boxes": 0,
+   "pole": "none",
+   "pole_why": "",
+   "reasons": [],
+   "site": null
+  },
+  {
+   "P": 0,
+   "W": 0,
+   "certified": true,
+   "count": 0,
+   "i": 19,
+   "j": 4,
+   "n_boxes": 0,
+   "pole": "none",
+   "pole_why": "",
+   "reasons": [],
+   "site": null
+  }
+ ],
+ "cells_sum_winding": 6,
+ "certified": true,
+ "certified_count": 88,
+ "code": {
+  "core_sha256": "b740c51a1db8cfe7220e1739bcd0d3f68b50b549889278b02e9caf20142b6d61",
+  "tests_sha256": "046010443981724c309909458468edb1fe25940bd0d8df36fc87480c2c6b650e"
+ },
+ "core": "s4_core_2026-11-28 v4 (fix 1)",
+ "count_sum": 88,
+ "grid_bits": 200,
+ "n_cells": 100,
+ "n_cells_certified": 100,
+ "n_zero_boxes": 88,
+ "p": "6.0",
+ "p_exact": "6/1",
+ "peak_mb": 33.5,
+ "poles_in_box": 82,
+ "prec": 256,
+ "reasons": [],
+ "search_starts_tried": 2,
+ "seconds": 49.88,
+ "starts_dropped": [],
+ "starts_in": 86,
+ "stats": {
+  "deg_hist": {
+   "12": 1146,
+   "16": 620,
+   "20": 528,
+   "24": 314,
+   "32": 128
+  },
+  "max_N": 224,
+  "max_patch_depth": 7,
+  "max_piece_depth": 3,
+  "patches": 2736,
+  "pieces": 11022,
+  "point_evals": 13983,
+  "taylors": 2736
+ },
+ "zeros": [
+  {
+   "cell": [
+    0,
+    3
+   ],
+   "contraction_log2": -45.0,
+   "ix": -29463311551927405799258110814942655936515438041669508254508463,
+   "iy": 17053010771539952776549826733800565562706147814216421902179739,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    0,
+    1
+   ],
+   "contraction_log2": -45.0,
+   "ix": -29463311551927405799258110814942655936515438041669508254508463,
+   "iy": -17053010771539952776549826733800565562706147814216421902179739,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    0,
+    0
+   ],
+   "contraction_log2": -47.2,
+   "ix": -28273283263979110558651347678679900933125870093990043361674790,
+   "iy": -31895751022122305741479493327672999378535789152072908458538694,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    0,
+    4
+   ],
+   "contraction_log2": -47.2,
+   "ix": -28273283263979110558651347678679900933125870093990043361674790,
+   "iy": 31895751022122305741479493327672999378535789152072908458538694,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    1,
+    1
+   ],
+   "contraction_log2": -45.5,
+   "ix": -27720571769534281186046889296787434268862947706563798828491858,
+   "iy": -17022785155049742788039385868226032106188811574820577822753317,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    1,
+    3
+   ],
+   "contraction_log2": -45.5,
+   "ix": -27720571769534281186046889296787434268862947706563798828491858,
+   "iy": 17022785155049742788039385868226032106188811574820577822753317,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    1,
+    4
+   ],
+   "contraction_log2": -47.2,
+   "ix": -26525773340706357343872176771339743698757633878579916510078638,
+   "iy": 31865802167802976155713833963169197085867805425292804330761545,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    1,
+    0
+   ],
+   "contraction_log2": -47.2,
+   "ix": -26525773340706357343872176771339743698757633878579916510078638,
+   "iy": -31865802167802976155713833963169197085867805425292804330761545,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    2,
+    3
+   ],
+   "contraction_log2": -46.5,
+   "ix": -25969373729092926960491415442763024692998587935686458803229748,
+   "iy": 16988748466103508327778956205553046194322499600828226984920592,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    2,
+    1
+   ],
+   "contraction_log2": -46.5,
+   "ix": -25969373729092926960491415442763024692998587935686458803229748,
+   "iy": -16988748466103508327778956205553046194322499600828226984920592,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    3,
+    0
+   ],
+   "contraction_log2": -47.3,
+   "ix": -24769216377435478526485158233404838584051263557281773870559260,
+   "iy": -31831611986068897651372798528812220936520990097105980938623550,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    3,
+    4
+   ],
+   "contraction_log2": -47.3,
+   "ix": -24769216377435478526485158233404838584051263557281773870559260,
+   "iy": 31831611986068897651372798528812220936520990097105980938623550,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    3,
+    3
+   ],
+   "contraction_log2": -47.2,
+   "ix": -24208672118700978341257129945224257199772395063142159355027181,
+   "iy": 16950098356240586330327795914433520779483436641712149302309962,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    3,
+    1
+   ],
+   "contraction_log2": -47.2,
+   "ix": -24208672118700978341257129945224257199772395063142159355027181,
+   "iy": -16950098356240586330327795914433520779483436641712149302309962,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    3,
+    2
+   ],
+   "contraction_log2": -35.6,
+   "ix": -24173682743729440819070663947589831932294282173196501619515029,
+   "iy": 0,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    4,
+    0
+   ],
+   "contraction_log2": -47.4,
+   "ix": -23002434847809582375881833873712984361256347993560439216517999,
+   "iy": -31792209161198621681757925045263162548857118767393740968190783,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    4,
+    4
+   ],
+   "contraction_log2": -47.4,
+   "ix": -23002434847809582375881833873712984361256347993560439216517999,
+   "iy": 31792209161198621681757925045263162548857118767393740968190783,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    4,
+    3
+   ],
+   "contraction_log2": -47.6,
+   "ix": -22437253673514121565588879880445676866000961907544274586396193,
+   "iy": 16905786142302860770446856308810130470819936176698584627426425,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    4,
+    1
+   ],
+   "contraction_log2": -47.6,
+   "ix": -22437253673514121565588879880445676866000961907544274586396193,
+   "iy": -16905786142302860770446856308810130470819936176698584627426425,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    4,
+    2
+   ],
+   "contraction_log2": -37.9,
+   "ix": -22197754034911158120109218957496680667637704790451469883573907,
+   "iy": 0,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    5,
+    0
+   ],
+   "contraction_log2": -47.4,
+   "ix": -21224018646667622185602752392309710538814004451764969991992315,
+   "iy": -31746317342208879808862176772441264602755692861555393232853794,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    5,
+    4
+   ],
+   "contraction_log2": -47.4,
+   "ix": -21224018646667622185602752392309710538814004451764969991992315,
+   "iy": 31746317342208879808862176772441264602755692861555393232853794,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    5,
+    1
+   ],
+   "contraction_log2": -48.0,
+   "ix": -20653716245755635868776672239247749309793286089219563196690345,
+   "iy": -16854412230284978544263095337771619469652615396035936929280717,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    5,
+    3
+   ],
+   "contraction_log2": -48.0,
+   "ix": -20653716245755635868776672239247749309793286089219563196690345,
+   "iy": 16854412230284978544263095337771619469652615396035936929280717,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    5,
+    2
+   ],
+   "contraction_log2": -40.4,
+   "ix": -20191874102617304871921894974961438038603204266253845379820087,
+   "iy": 0,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    6,
+    0
+   ],
+   "contraction_log2": -47.4,
+   "ix": -19432262892159785938006344045846187785843504674214402734645142,
+   "iy": -31692233881713036478866095257662851938280313039906765619771696,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    6,
+    4
+   ],
+   "contraction_log2": -47.4,
+   "ix": -19432262892159785938006344045846187785843504674214402734645142,
+   "iy": 31692233881713036478866095257662851938280313039906765619771696,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    6,
+    3
+   ],
+   "contraction_log2": -48.6,
+   "ix": -18856456992672389317696560495982762238245935504512273419706951,
+   "iy": 16794064219615351167155104870515166278419498285318605925271208,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    6,
+    1
+   ],
+   "contraction_log2": -48.6,
+   "ix": -18856456992672389317696560495982762238245935504512273419706951,
+   "iy": -16794064219615351167155104870515166278419498285318605925271208,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    7,
+    2
+   ],
+   "contraction_log2": -43.1,
+   "ix": -18152333931293199677686987699732439311080647368734516098888041,
+   "iy": 0,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    7,
+    4
+   ],
+   "contraction_log2": -47.5,
+   "ix": -17625084288565126615977210782386295328107519910987370761250517,
+   "iy": 31627650855064140163550150574035702861582861276067417325024815,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    7,
+    0
+   ],
+   "contraction_log2": -47.5,
+   "ix": -17625084288565126615977210782386295328107519910987370761250517,
+   "iy": -31627650855064140163550150574035702861582861276067417325024815,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    7,
+    3
+   ],
+   "contraction_log2": -48.9,
+   "ix": -17043687538089293936749154841382459017653725278973208430685434,
+   "iy": 16722060106900487306983935240277046712599403937920833940961664,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    7,
+    1
+   ],
+   "contraction_log2": -48.9,
+   "ix": -17043687538089293936749154841382459017653725278973208430685434,
+   "iy": -16722060106900487306983935240277046712599403937920833940961664,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    8,
+    2
+   ],
+   "contraction_log2": -40.8,
+   "ix": -16075703301631344701417143879562510258337791031995067818823270,
+   "iy": 0,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    8,
+    0
+   ],
+   "contraction_log2": -47.6,
+   "ix": -15799904497130505026056787210819701139547786569557118934693720,
+   "iy": -31549387070233857571619434440945127281424595976160361771116053,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    8,
+    4
+   ],
+   "contraction_log2": -47.6,
+   "ix": -15799904497130505026056787210819701139547786569557118934693720,
+   "iy": 31549387070233857571619434440945127281424595976160361771116053,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    9,
+    3
+   ],
+   "contraction_log2": -49.3,
+   "ix": -15213518821115979163199369362709694990197704188487595017646516,
+   "iy": 16634532072176305951452108124749681666954355687441028301641685,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    9,
+    1
+   ],
+   "contraction_log2": -49.3,
+   "ix": -15213518821115979163199369362709694990197704188487595017646516,
+   "iy": -16634532072176305951452108124749681666954355687441028301641685,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    9,
+    2
+   ],
+   "contraction_log2": -49.3,
+   "ix": -13960230472542623508256588939724880974893074049730231168610216,
+   "iy": 0,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    9,
+    4
+   ],
+   "contraction_log2": -46.9,
+   "ix": -13953472574920322954849838857798160232693214058479738876912027,
+   "iy": 31452980033922826204367210989601331453607517586236882579578716,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    9,
+    0
+   ],
+   "contraction_log2": -46.9,
+   "ix": -13953472574920322954849838857798160232693214058479738876912027,
+   "iy": -31452980033922826204367210989601331453607517586236882579578716,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    10,
+    3
+   ],
+   "contraction_log2": -49.6,
+   "ix": -13364219582994018749864838470233720459348958200410543276728748,
+   "iy": 16525743144519848449732322905101692684625384679707692196972483,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    10,
+    1
+   ],
+   "contraction_log2": -49.6,
+   "ix": -13364219582994018749864838470233720459348958200410543276728748,
+   "iy": -16525743144519848449732322905101692684625384679707692196972483,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    10,
+    0
+   ],
+   "contraction_log2": -46.3,
+   "ix": -12081536057417768804636857156167102333520987949906456234763877,
+   "iy": -31332040317520373390576423714683389465524707167153362990347368,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    10,
+    4
+   ],
+   "contraction_log2": -46.3,
+   "ix": -12081536057417768804636857156167102333520987949906456234763877,
+   "iy": 31332040317520373390576423714683389465524707167153362990347368,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    11,
+    2
+   ],
+   "contraction_log2": -52.6,
+   "ix": -11809524842096667179239905352371653475651046767210729103236676,
+   "iy": 0,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    11,
+    1
+   ],
+   "contraction_log2": -50.1,
+   "ix": -11494903947271442227137497875182599918093408460105130728660515,
+   "iy": -16386978382346972324469342241045682151668982824981652327125776,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    11,
+    3
+   ],
+   "contraction_log2": -50.1,
+   "ix": -11494903947271442227137497875182599918093408460105130728660515,
+   "iy": 16386978382346972324469342241045682151668982824981652327125776,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    12,
+    4
+   ],
+   "contraction_log2": -45.8,
+   "ix": -10178012339427040172897693776335952676350519736168220522693689,
+   "iy": 31177064589536772997361698211128112588512602191791027004302873,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    12,
+    0
+   ],
+   "contraction_log2": -45.8,
+   "ix": -10178012339427040172897693776335952676350519736168220522693689,
+   "iy": -31177064589536772997361698211128112588512602191791027004302873,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    12,
+    1
+   ],
+   "contraction_log2": -50.3,
+   "ix": -9607249470872746354352104749311479729603322780094717364315390,
+   "iy": -16204884716604735298659257835979812660231182024466542935791397,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    12,
+    3
+   ],
+   "contraction_log2": -50.3,
+   "ix": -9607249470872746354352104749311479729603322780094717364315390,
+   "iy": 16204884716604735298659257835979812660231182024466542935791397,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    13,
+    4
+   ],
+   "contraction_log2": -44.8,
+   "ix": -8232355663293371553545048696578732798871696717437117905605345,
+   "iy": 30971927777762185805239467723285303166966609435786515011093718,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    13,
+    0
+   ],
+   "contraction_log2": -44.8,
+   "ix": -8232355663293371553545048696578732798871696717437117905605345,
+   "iy": -30971927777762185805239467723285303166966609435786515011093718,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    13,
+    1
+   ],
+   "contraction_log2": -50.8,
+   "ix": -7709379511506166108899617624776751515963523712924008392593222,
+   "iy": -15959616773990921536508515257830936915963359919528360399751132,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    13,
+    3
+   ],
+   "contraction_log2": -50.8,
+   "ix": -7709379511506166108899617624776751515963523712924008392593222,
+   "iy": 15959616773990921536508515257830936915963359919528360399751132,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    13,
+    2
+   ],
+   "contraction_log2": -56.2,
+   "ix": -7505182471806695091579840446827389405619303570754575240131414,
+   "iy": 0,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    14,
+    4
+   ],
+   "contraction_log2": -43.8,
+   "ix": -6224829143163622713972202532329123506747370891505551484825268,
+   "iy": 30674493878298161500372225427347452695704151330241914209409897,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    14,
+    0
+   ],
+   "contraction_log2": -43.8,
+   "ix": -6224829143163622713972202532329123506747370891505551484825268,
+   "iy": -30674493878298161500372225427347452695704151330241914209409897,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    14,
+    1
+   ],
+   "contraction_log2": -51.1,
+   "ix": -5822410883309842219288863660071461796113308469202667125573843,
+   "iy": -15624414973616055342841352072634529378367743093911104423111629,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    14,
+    3
+   ],
+   "contraction_log2": -51.1,
+   "ix": -5822410883309842219288863660071461796113308469202667125573843,
+   "iy": 15624414973616055342841352072634529378367743093911104423111629,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    15,
+    2
+   ],
+   "contraction_log2": -56.8,
+   "ix": -5467980597230726265107086726931310183728017891767222219535511,
+   "iy": 0,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    15,
+    4
+   ],
+   "contraction_log2": -44.0,
+   "ix": -4198049579205618260266634403791923989823808893874738762845977,
+   "iy": 30153289176621871584363054845750882085883483991301569892007868,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    15,
+    0
+   ],
+   "contraction_log2": -44.0,
+   "ix": -4198049579205618260266634403791923989823808893874738762845977,
+   "iy": -30153289176621871584363054845750882085883483991301569892007868,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    15,
+    4
+   ],
+   "contraction_log2": -39.7,
+   "ix": -4078559199586473107305307740387194721683421904989021486388311,
+   "iy": 33320702685674372465918267132989585033255580447689802293101732,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    15,
+    0
+   ],
+   "contraction_log2": -39.7,
+   "ix": -4078559199586473107305307740387194721683421904989021486388311,
+   "iy": -33320702685674372465918267132989585033255580447689802293101732,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    16,
+    1
+   ],
+   "contraction_log2": -51.8,
+   "ix": -3981756093546287279065995915382070595551814249504297101667894,
+   "iy": -15162700085667997888766583371233554010653387522836116399082990,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    16,
+    3
+   ],
+   "contraction_log2": -51.8,
+   "ix": -3981756093546287279065995915382070595551814249504297101667894,
+   "iy": 15162700085667997888766583371233554010653387522836116399082990,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    16,
+    2
+   ],
+   "contraction_log2": -56.1,
+   "ix": -3520519241093116317264112411142674028968443484153083433964761,
+   "iy": 0,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    16,
+    0
+   ],
+   "contraction_log2": -45.1,
+   "ix": -3283047322942580023497411821895166529917309666160031417487791,
+   "iy": -23931189114132790361300501594098241440151329238359530252518557,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    16,
+    4
+   ],
+   "contraction_log2": -45.1,
+   "ix": -3283047322942580023497411821895166529917309666160031417487791,
+   "iy": 23931189114132790361300501594098241440151329238359530252518557,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    17,
+    0
+   ],
+   "contraction_log2": -44.3,
+   "ix": -2405289123066392630096085831775243434622498141426340333769040,
+   "iy": -29318392027532687306119908287487444695025357613022062858376225,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    17,
+    4
+   ],
+   "contraction_log2": -44.3,
+   "ix": -2405289123066392630096085831775243434622498141426340333769040,
+   "iy": 29318392027532687306119908287487444695025357613022062858376225,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    17,
+    3
+   ],
+   "contraction_log2": -51.6,
+   "ix": -2330489848871132788300524343295934142472420497594264419011252,
+   "iy": 14179193822401528265082666274287533235346692020887955852118376,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    17,
+    1
+   ],
+   "contraction_log2": -51.6,
+   "ix": -2330489848871132788300524343295934142472420497594264419011252,
+   "iy": -14179193822401528265082666274287533235346692020887955852118376,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    17,
+    1
+   ],
+   "contraction_log2": -52.1,
+   "ix": -1805829655812909472133227675695807006432243413401699766396873,
+   "iy": -14421808276332672321838188771112420071807169493779717397243909,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    17,
+    3
+   ],
+   "contraction_log2": -52.1,
+   "ix": -1805829655812909472133227675695807006432243413401699766396873,
+   "iy": 14421808276332672321838188771112420071807169493779717397243909,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    17,
+    2
+   ],
+   "contraction_log2": -54.4,
+   "ix": -1698424394113358212777882749458131767705148168262096830095934,
+   "iy": 0,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    17,
+    0
+   ],
+   "contraction_log2": -45.0,
+   "ix": -1588885049646113333489923431747553981096000874336179292797905,
+   "iy": -28860024813234430039386854251022351205080016938204245926555246,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    17,
+    4
+   ],
+   "contraction_log2": -45.0,
+   "ix": -1588885049646113333489923431747553981096000874336179292797905,
+   "iy": 28860024813234430039386854251022351205080016938204245926555246,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    18,
+    1
+   ],
+   "contraction_log2": -51.0,
+   "ix": -11743036239446654826754803761434519502381712419885770064323,
+   "iy": -14567095250461122531877503342622426854105936321412718068724723,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    18,
+    3
+   ],
+   "contraction_log2": -51.0,
+   "ix": -11743036239446654826754803761434519502381712419885770064323,
+   "iy": 14567095250461122531877503342622426854105936321412718068724723,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    18,
+    4
+   ],
+   "contraction_log2": -49.7,
+   "ix": -11157731353466080859719468596229701269066551652372472503605,
+   "iy": 29132628237432444946735670905265103153467640957242096179335980,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    18,
+    0
+   ],
+   "contraction_log2": -49.7,
+   "ix": -11157731353466080859719468596229701269066551652372472503605,
+   "iy": -29132628237432444946735670905265103153467640957242096179335980,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    18,
+    2
+   ],
+   "contraction_log2": -51.2,
+   "ix": -10483756259143742183831637242021325017316164852921414505327,
+   "iy": 0,
+   "source": "map",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    1,
+    2
+   ],
+   "contraction_log2": -31.5,
+   "ix": -28049241420354701063659618271928958968067377822142491116940274,
+   "iy": 0,
+   "source": "search",
+   "w_log2": -60
+  },
+  {
+   "cell": [
+    2,
+    2
+   ],
+   "contraction_log2": -33.5,
+   "ix": -26123143905679564969445964242546914238468265311604245300249767,
+   "iy": 0,
+   "source": "search",
+   "w_log2": -60
+  }
+ ],
+ "zeros_from_map": 86,
+ "zeros_from_search": 2
+}

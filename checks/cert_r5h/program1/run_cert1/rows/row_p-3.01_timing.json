@@ -1,0 +1,10 @@
+{
+ "timing": {
+  "grid_s": 15.1,
+  "box_walk_s": 3.6,
+  "zeros_s": 0.5,
+  "total_s": 19.2
+ },
+ "wall": 19.16,
+ "peak_mb": 30.0
+}

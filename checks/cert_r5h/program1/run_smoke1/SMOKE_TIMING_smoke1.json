@@ -1,0 +1,11 @@
+{
+ "timing": {
+  "grid_s": 15.3,
+  "box_walk_s": 3.6,
+  "zeros_s": 0.5,
+  "total_s": 19.4
+ },
+ "wall": 19.44,
+ "peak_mb": 31.7,
+ "sha256_of_row_file": "1d124c6be0c236ad2f0e0307fe796da264de6f83a5fdc191c2d2b11fd4a5693d"
+}

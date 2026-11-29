@@ -4,7 +4,7 @@
 
 To cite this work, use the concept DOI 10.5281/zenodo.23780635 for all versions, and 10.5281/zenodo.23780636 for version 1.2.
 
-Ronald Lee Hampton Jr., VetTech Homefront LLC. 27 October 2026. Version 1.5, 20 November 2026. Earlier versions: 1.4 (6 November 2026), 1.3 (30 October 2026), 1.2 (29 October 2026), 1.1 (29 October 2026), 1.0 (28 October 2026).
+Ronald Lee Hampton Jr., VetTech Homefront LLC. 27 October 2026. Version 1.6, 29 November 2026. Earlier versions: 1.5 (20 November 2026), 1.4 (6 November 2026), 1.3 (30 October 2026), 1.2 (29 October 2026), 1.1 (29 October 2026), 1.0 (28 October 2026).
 
 Collaborator: Elena Gortcheva, PhD, Program Director, Data Analytics.
 
@@ -25,6 +25,10 @@ through a Mellin-Barnes representation, with written proofs of the pieces the au
 
 Version 1.5 adds, in `lean/`, a Lean 4 proof of the paper's integer part: the Pell chain, Proposition 4.4, Proposition W, and the
 identities of Proposition B. The section "The Lean proof" below says what it proves and what it takes as given.
+
+Version 1.6 adds Appendix B to the paper: a computer-assisted proof, in interval and ball arithmetic that rests on the arithmetic named
+there, of the zero counts of the sweep's part (B), 6,229 zeros in the 77 boxes, each simple and in a proven square of its own. The two
+programs that make it, and what they printed, are in `checks/cert_r5h/`.
 
 ## Status, at its real size
 
@@ -58,6 +62,15 @@ identities of Proposition B. The section "The Lean proof" below says what it pro
   Lean 4 proof, with the Mathlib library, of the integer and binomial part of Sections 4.5 and 4.6, described in the next section. The
   Lean file was drafted with an AI instrument at the author's direction (2 November 2026), and Lean's kernel checks it. No mathematician
   has read it yet.
+- Version 1.6 (29 November 2026) changes no statement, proof, number or formula of 1.5 outside the date line, the Status paragraph,
+  part (B) of Section 6.6, items 5 and 7 of Section 7, the new Appendix B and two new references (revision r5h). Appendix B proves the
+  zero counts of part (B) by a computer-assisted proof, made twice, by two programs, each written with one Claude model and checked by
+  another before it ran; they agree on every count and every cell, and each square of the first lies inside a square of the second. It
+  rests on the arithmetic named in Appendix B and on each program doing what its text says; a mistake shared by both would not show.
+  The files in `checks/cert_r5h/` come from a rerun of both programs on 28 November 2026, from copies that differ only in names,
+  paths, comments and printed text, one added import for a relative path, no machine name in what they write, and LF line ends in
+  their output files; the rerun gave the same results. What version 1.6 adds has had AI checks by a second Claude model, and no
+  mathematician has read it or either program.
 - Searches of the published sources reached (16 October and 2 November 2026, the second with a citation check at the source) did not
   find this closed form, or Kim and Thorne's sum treated by a Mellin transform. The second found Lemma L's unshifted case in print
   three times (Ueno and Nishizawa) and the integer pairs of the Pell chain in print (Luca and Szalay, 2004; the OEIS), with no tie to
@@ -141,17 +154,20 @@ mark of an unproved step) does not appear. The lines for the theorems named abov
 
 ## Files
 
-- `paper/Hampton_pass-sum_proof-pieces_2026-10-27_r5g.pdf` and `.tex` (with its plot data in `paper/fig_r5/`): the proof pieces,
-  versions 1.4 and 1.5. The version 1.3 files, `..._r5f.pdf` and `.tex`, the version 1.2 files, `..._r5e.pdf` and `.tex`, the version 1.1
-  files, `..._r5d.pdf` and `.tex`, and the version 1.0 files, `..._r5b.pdf` and `.tex`, stay beside them.
+- `paper/Hampton_pass-sum_proof-pieces_2026-10-27_r5h.pdf` and `.tex` (with its plot data in `paper/fig_r5/`): the proof pieces,
+  version 1.6. The version 1.4 and 1.5 files, `..._r5g.pdf` and `.tex`, the version 1.3 files, `..._r5f.pdf` and `.tex`, the version 1.2
+  files, `..._r5e.pdf` and `.tex`, the version 1.1 files, `..._r5d.pdf` and `.tex`, and the version 1.0 files, `..._r5b.pdf` and
+  `.tex`, stay beside them.
   Where the paper cites the author's working records by file name (in typewriter type), those records are not in this repository.
 - `paper/Hampton_problem-statement_for-outside-readers_2026-10-28_r2.pdf`: the problem stated with every symbol and its range, where
   the logarithms vanish (the Pell chain), the standing, and references (five pages; revised for version 1.1). The version 1.0 page,
   without `_r2`, stays beside it.
-- `checks/`: the checking scripts (Python) and what they printed. `check_r5d_2026-10-29.py` is the checker of versions 1.1 to 1.5
-  (22 checks; 1.2 to 1.5 change nothing it checks), and `check_r5g_2026-11-06.py` checks the steps that version 1.4 writes
+- `checks/`: the checking scripts (Python) and what they printed. `check_r5d_2026-10-29.py` is the checker of versions 1.1 to 1.6
+  (22 checks; 1.2 to 1.6 change nothing it checks), and `check_r5g_2026-11-06.py` checks the steps that version 1.4 writes
   out (11 checks; it needs sympy and mpmath). The earlier checkers look for the plot data in `fig_r5/` beside `checks/`; to run one,
   copy `paper/fig_r5/` there first.
+- `checks/cert_r5h/`: the two programs of Appendix B, their inputs, and what they printed. Its own README, `README_cert_r5h.txt`,
+  says what each file is and how to run them. The first program needs Python with mpmath 1.3.0, the second python-flint 0.9.0.
 - `lean/`: the Lean proof and what builds it (see "The Lean proof" above). `PellPilot/PassSumPell.lean` is the proof;
   `lean-toolchain`, `lakefile.toml` and `lake-manifest.json` pin Lean and Mathlib; `build_output_2026-11-20.txt` is the build line's
   whole output; `.gitignore` keeps a local build's `.lake` folder out of git; `LICENSE` is the MIT License.
@@ -161,8 +177,10 @@ mark of an unproved step) does not appear. The lines for the theorems named abov
 - `SHA256SUMS.txt`: a fingerprint of every file in this version; text files carry LF line ends in every clone, so the list matches
   any checkout or download. `SHA256SUMS.txt.ots`: an OpenTimestamps proof for that list (it carries only the list's hash; verifiable
   at opentimestamps.org), made when this version is released; it is complete once the Bitcoin chain confirms it.
-  Version 1.4's list is confirmed in Bitcoin block 974994; its proof (it carries only the list's hash; verifiable at opentimestamps.org)
+  Version 1.5's list is confirmed in Bitcoin block 976796; its proof (it carries only the list's hash; verifiable at opentimestamps.org)
   is kept in `timestamps/`, listed below.
+- `timestamps/SHA256SUMS_v1.5_2026-11-20.txt` and its `.ots`: version 1.5's fingerprint list (20 November 2026) and its OpenTimestamps
+  proof, confirmed in Bitcoin block 976796.
 - `timestamps/SHA256SUMS_v1.4_2026-11-06.txt` and its `.ots`: version 1.4's fingerprint list (6 November 2026) and its OpenTimestamps
   proof, confirmed in Bitcoin blocks 974994, 975023 and 975026.
 - `timestamps/SHA256SUMS_v1.3_2026-10-30.txt` and its `.ots`: version 1.3's fingerprint list (30 October 2026) and its OpenTimestamps
@@ -175,6 +193,13 @@ mark of an unproved step) does not appear. The lines for the theorems named abov
   confirmed in Bitcoin blocks 973597, 973607 and 973623.
 - `timestamps/SHA256SUMS_2026-10-27.txt` and its `.ots`: the first version's fingerprint list (27 October 2026) and its OpenTimestamps
   proof, confirmed in Bitcoin blocks 973446 and 973453.
+
+## About the author
+
+Ronald Lee Hampton Jr. is the founder of VetTech Homefront LLC, which teaches everyday people and schools to use AI well. He
+served 14 years in the US Army as a Cavalry Scout and was honorably discharged. He then worked more than four years on NASA
+contracts, in configuration management and in systems integration and test. He holds a B.S. in Computer Science from the
+University of Maryland Global Campus (2026) and is studying there for a second bachelor's degree, in artificial intelligence.
 
 ## License
 

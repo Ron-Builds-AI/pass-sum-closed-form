@@ -1,0 +1,148 @@
+STEP 4, THE SECOND CERTIFICATION, job cert2, tag cert2: started 2026-11-28 22:31:25, written 2026-11-28 22:42:20 (wall 655 s)
+PASSED 2026-11-28 22:42:20; MP1 PASS; MP2 PASS; MP3 PASS; MP4 PASS; MP5 PASS; EVERY_ROW_RAN PASS; rows AGREE with cert1 77 of 77; NOT REACHED 0; DIFFER 0; not run 0; zeros in step 4 squares 6229; wall 655 s; READ_cert2.txt
+Code: core b740c51a1db8cfe7220e1739bcd0d3f68b50b549889278b02e9caf20142b6d61, tests 046010443981724c309909458468edb1fe25940bd0d8df36fc87480c2c6b650e, compare cfb8ad902dde328d2aca8e641b9d38d24cd84ddc1b4c7a272a897a4259bba34b, driver d12f019208883c082d1f68586a095e9f9db53ae9a2496cd1e3374be122d5d36e; python 3.14.5, python-flint 0.9.0; the files the same at the end: True
+Criteria: cert2_criteria_2026-11-28.md, section 2 of BUILD_RECORD_step4_2026-11-28.md, sha256 94b5237ee5977390ac1ff715924e588e7605b4a1e729545cab1e9e08207a364a; equals its stamp: True; the build record is not beside this program, so the criteria were not compared with it (only a record that differs fails MP4)
+Scope of a step 4 certified count: the zeros of Phi as the whole infinite series, at the exact decimal row label, inside the box of the criteria, section 2.1.
+What it rests on (trusted, not proven here): Arb's inclusion property in FLINT as shipped in python-flint 0.9.0 (add, subtract, multiply, divide, exp, log 2, pi, the argument, and power series multiply, inverse and exp), exact Python whole numbers and fractions, and this program being right.
+Compared against: ../program1/run_cert1
+Independence: this builder (claude-fable-5-2) and this library (Arb) are not the first tool's (claude-opus-5-5, mpmath.iv). No .py file of the first tool was opened. The rows are computed first and written; the compare then reads the first tool's row files as data.
+
+MUST-PASS
+  MP1 tail battery: PASS (77 rows, 16632 checks, 0 violations; smallest bound over true tail 1.003740581429047; regions where the bound's conditions failed and were not used: 0)
+  MP2 inclusion battery: PASS (77 rows, 20020 checks, 0 misses; 308 piece models; closest approach 0.9996542312678801 of a radius; unusable regions 0)
+  MP3 known answers and planted negatives: PASS
+      PASS  KA1 three zeros over 2^u - 1, two stacked cells: counts 3 and 0
+      PASS  KA2 one term of Phi (n = 4, p = 3/2): counts 1, 1, 1 with the pole shown present
+      PASS  KA3 2^u - 3, two stacked cells: counts 1 and 1, both zeros found by the search
+      PASS  KA4 u^2 + 1 on [-2, 2]^2: count 2
+      PASS  KA5 1/(2^u - 1): winding -1, one pole, count 0
+      PASS  KA6 (1 + i) u on four cells: the zero counted in its own cell only
+      PASS  an edge along the real axis through the zero 1/4 refuses
+      PASS  an edge along x = 1/4 through the zero refuses
+      PASS  an edge through the pole of 1/(2^u - 1) refuses
+      PASS  a grid whose row cut runs through a zero is not certified
+      PASS  Phi, p = 3: the edge Im u = 0 from -15.5 to -14.5, through its real zero, refuses
+      PASS  a square round no zero fails (Phi, p = -3.05, u = 1 + i)
+      PASS  a square round no zero fails (KA1 at 0.4 - 0.4i)
+      PASS  a square holding two zeros 1/1000 apart fails, centred between them
+      PASS  a square holding two zeros fails, centred off their midpoint
+      PASS  control: a small square round one of the two zeros succeeds
+      PASS  a square on a double zero fails, centred on it
+      PASS  a square on a double zero fails, centred off it
+      PASS  a zero at 2^-60 (1 + 2^-31) on the real axis, outside the recorded square but inside Arb's rounded-up one, fails
+      PASS  control: a zero at 2^-60 (1 - 2^-31) on the real axis, just inside the recorded square of half-width 2^-60, succeeds
+      PASS  a zero at 2^-60 (1 + 2^-31) on the imaginary axis, outside the recorded square but inside Arb's rounded-up one, fails
+      PASS  control: a zero at 2^-60 (1 - 2^-31) on the imaginary axis, just inside the recorded square of half-width 2^-60, succeeds
+      PASS  a cell holding two zeros with one square and no search is not certified
+      PASS  the same zero from two starting points is counted once (overlapping squares)
+      PASS  a site where Q_n is 0 to 900 bits but p is not whole is undecided
+      PASS  an undecided site leaves its cell and the grid not certified
+      PASS  whole p = 3: the sites n = 3 to 15, k = 0 are absent by exact arithmetic, n = 0, 1, 2 present
+      PASS  whole p = 3, k = 1: the site is present (ball)
+      PASS  compare: control: the copy agrees with cert1's row
+      PASS  compare: a cell count off by one is caught
+      PASS  compare: a cell winding off by one is caught
+      PASS  compare: a changed pole word is caught
+      PASS  compare: a square moved by 2^-50 is caught
+      PASS  compare: a missing square is caught
+      PASS  compare: a square filed under the wrong cell is caught
+      PASS  compare: a box winding off by one is caught
+      PASS  compare: a change on cert1's side is caught too
+      PASS  compare: a row step 4 did not certify reads NOT REACHED, never AGREES
+      PASS  a planted fault in the piece model (degree 2, remainder dropped), row -3.05: 34 misses of 42 checks (must be above 0)
+      PASS  a planted fault in the piece model (degree 2, remainder dropped), row 3.0: 33 misses of 42 checks (must be above 0)
+      PASS  a planted fault in the piece model (degree 2, remainder dropped), row 6.05: 33 misses of 42 checks (must be above 0)
+  MP4 the criteria applied as written: PASS (second reading of every row; every row listed once; section 2 equals its stamp)
+  MP5 no contradiction with cert1: PASS (rows that DIFFER: 0)
+  Every row ran: PASS (77 of 77)
+  Crisis first: not applicable (a math job; no reply to any person)
+
+DIFFERENCES FROM cert1 (every one, both values): 0
+
+READ-AND-REPORT
+  of the 77 rows asked: AGREE 77, DIFFER 0, NOT REACHED 0, not run 0 (the map has 77 rows; the END line counts not run against all 77)
+  zeros in step 4 squares on the rows that ran: 6229 (from the 10-25 map's starting points 6116, from step 4's own search 113); cert1's count on those rows: 6229
+  cert1 boxes lying wholly inside the step 4 square that meets them: 6229 of 6229
+  largest N 224; worst worker peak working set 34.1 MiB; longest row 51.5 s
+
+  p       step 4 verdict         compare     step 4  cert1   measured  winding  poles  cells      squares   map/own   N max  depth  patches   pieces   s
+  -3.05   CERTIFIED BY STEP 4    AGREES      57      57      57        7        50     55 of 55   57        57/0      192    6/3    1544      6228     21.51
+  -3.01   CERTIFIED BY STEP 4    AGREES      57      57      57        7        50     55 of 55   57        57/0      192    6/3    1544      6226     25.01
+  -3.0    CERTIFIED BY STEP 4    AGREES      56      56      56        7        49     55 of 55   56        56/0      192    6/3    1544      6226     22.21
+  -2.99   CERTIFIED BY STEP 4    AGREES      61      61      61        6        55     60 of 60   61        61/0      192    6/3    1678      6766     26.23
+  -2.95   CERTIFIED BY STEP 4    AGREES      61      61      61        6        55     60 of 60   61        61/0      192    6/3    1678      6770     28.2
+  -2.75   CERTIFIED BY STEP 4    AGREES      61      61      61        6        55     60 of 60   61        61/0      192    6/3    1676      6778     29.09
+  -2.5    CERTIFIED BY STEP 4    AGREES      61      61      61        6        55     60 of 60   61        61/0      192    6/3    1678      6784     28.89
+  -2.25   CERTIFIED BY STEP 4    AGREES      61      61      61        6        55     60 of 60   61        61/0      196    6/3    1680      6782     29.12
+  -2.05   CERTIFIED BY STEP 4    AGREES      61      61      61        6        55     60 of 60   61        61/0      196    6/3    1684      6798     29.94
+  -2.01   CERTIFIED BY STEP 4    AGREES      61      61      61        6        55     60 of 60   61        61/0      196    6/3    1680      6786     29.15
+  -2.0    CERTIFIED BY STEP 4    AGREES      61      61      61        6        55     60 of 60   61        61/0      196    6/3    1680      6788     28.94
+  -1.99   CERTIFIED BY STEP 4    AGREES      67      67      67        7        60     65 of 65   67        67/0      196    6/3    1810      7314     32.03
+  -1.95   CERTIFIED BY STEP 4    AGREES      67      67      67        7        60     65 of 65   67        67/0      196    6/3    1814      7324     31.19
+  -1.75   CERTIFIED BY STEP 4    AGREES      67      67      67        7        60     65 of 65   67        67/0      196    6/3    1812      7322     31.82
+  -1.5    CERTIFIED BY STEP 4    AGREES      67      67      67        7        60     65 of 65   67        67/0      196    6/3    1816      7346     31.93
+  -1.25   CERTIFIED BY STEP 4    AGREES      67      67      67        7        60     65 of 65   67        67/0      200    6/3    1808      7306     30.76
+  -1.05   CERTIFIED BY STEP 4    AGREES      67      67      67        7        60     65 of 65   67        67/0      200    7/3    1814      7334     32.37
+  -1.01   CERTIFIED BY STEP 4    AGREES      67      67      67        7        60     65 of 65   67        67/0      200    6/3    1814      7342     32.27
+  -1.0    CERTIFIED BY STEP 4    AGREES      67      67      67        7        60     65 of 65   67        67/0      200    6/3    1814      7342     31.17
+  -0.99   CERTIFIED BY STEP 4    AGREES      72      72      72        7        65     70 of 70   72        72/0      200    6/3    1950      7894     34.47
+  -0.95   CERTIFIED BY STEP 4    AGREES      72      72      72        7        65     70 of 70   72        72/0      200    6/3    1946      7868     33.46
+  -0.75   CERTIFIED BY STEP 4    AGREES      72      72      72        7        65     70 of 70   72        72/0      200    6/3    1948      7876     33.98
+  -0.5    CERTIFIED BY STEP 4    AGREES      72      72      72        7        65     70 of 70   72        72/0      200    6/3    1948      7860     34.17
+  -0.25   CERTIFIED BY STEP 4    AGREES      72      72      72        7        65     70 of 70   72        72/0      200    6/3    1948      7870     34.03
+  -0.05   CERTIFIED BY STEP 4    AGREES      72      72      72        7        65     70 of 70   72        72/0      204    6/3    1942      7844     34.77
+  -0.01   CERTIFIED BY STEP 4    AGREES      72      72      72        7        65     70 of 70   72        72/0      204    6/3    1946      7854     34.74
+  0.0     CERTIFIED BY STEP 4    AGREES      72      72      72        7        65     70 of 70   72        72/0      204    6/3    1946      7856     34.23
+  0.01    CERTIFIED BY STEP 4    AGREES      78      78      78        8        70     75 of 75   78        78/0      204    6/3    2078      8386     36.29
+  0.05    CERTIFIED BY STEP 4    AGREES      78      78      78        8        70     75 of 75   78        78/0      204    6/3    2078      8386     36.47
+  0.25    CERTIFIED BY STEP 4    AGREES      78      78      78        8        70     75 of 75   78        78/0      204    6/3    2080      8402     34.7
+  0.5     CERTIFIED BY STEP 4    AGREES      78      78      78        8        70     75 of 75   78        78/0      204    6/3    2078      8394     35.67
+  0.75    CERTIFIED BY STEP 4    AGREES      78      78      78        8        70     75 of 75   78        78/0      204    6/3    2074      8352     34.91
+  0.95    CERTIFIED BY STEP 4    AGREES      78      78      78        8        70     75 of 75   78        78/0      208    6/3    2076      8356     36.94
+  0.99    CERTIFIED BY STEP 4    AGREES      78      78      78        8        70     75 of 75   78        78/0      208    6/3    2078      8368     36.61
+  1.0     CERTIFIED BY STEP 4    AGREES      77      77      77        8        69     75 of 75   77        77/0      208    6/3    2078      8366     34.57
+  1.01    CERTIFIED BY STEP 4    AGREES      84      84      84        9        75     80 of 80   84        84/0      208    6/3    2210      8916     37.98
+  1.05    CERTIFIED BY STEP 4    AGREES      84      84      84        9        75     80 of 80   84        84/0      208    6/3    2212      8928     38.09
+  1.25    CERTIFIED BY STEP 4    AGREES      82      82      82        7        75     80 of 80   82        82/0      208    6/3    2206      8894     37.43
+  1.5     CERTIFIED BY STEP 4    AGREES      82      82      82        7        75     80 of 80   82        82/0      208    6/3    2206      8914     35.37
+  1.75    CERTIFIED BY STEP 4    AGREES      82      82      82        7        75     80 of 80   82        82/0      208    6/3    2206      8878     38.79
+  1.95    CERTIFIED BY STEP 4    AGREES      82      82      82        7        75     80 of 80   82        82/0      208    6/3    2204      8870     38.33
+  1.99    CERTIFIED BY STEP 4    AGREES      82      82      82        7        75     80 of 80   82        82/0      208    6/2    2204      8872     38.28
+  2.0     CERTIFIED BY STEP 4    AGREES      82      82      82        7        75     80 of 80   82        82/0      208    6/2    2204      8870     38.45
+  2.01    CERTIFIED BY STEP 4    AGREES      88      88      88        8        80     85 of 85   88        88/0      208    6/2    2336      9410     40.9
+  2.05    CERTIFIED BY STEP 4    AGREES      88      88      88        8        80     85 of 85   88        88/0      212    6/2    2336      9412     39.46
+  2.25    CERTIFIED BY STEP 4    AGREES      88      88      88        8        80     85 of 85   88        88/0      212    6/3    2336      9410     39.31
+  2.5     CERTIFIED BY STEP 4    AGREES      88      88      88        8        80     85 of 85   88        88/0      212    6/3    2344      9416     41.4
+  2.75    CERTIFIED BY STEP 4    AGREES      88      88      88        8        80     85 of 85   88        86/2      212    6/3    2344      9426     40.66
+  2.95    CERTIFIED BY STEP 4    AGREES      88      88      88        8        80     85 of 85   88        84/4      212    7/2    2338      9406     42.37
+  2.99    CERTIFIED BY STEP 4    AGREES      88      88      88        8        80     85 of 85   88        88/0      212    7/2    2338      9410     42.39
+  3.0     CERTIFIED BY STEP 4    AGREES      75      75      75        8        67     85 of 85   75        74/1      212    7/2    2338      9400     40.85
+  3.01    CERTIFIED BY STEP 4    AGREES      91      91      91        6        85     90 of 90   91        88/3      212    7/3    2470      9942     42.28
+  3.05    CERTIFIED BY STEP 4    AGREES      91      91      91        6        85     90 of 90   91        91/0      212    6/2    2468      9948     43.15
+  3.25    CERTIFIED BY STEP 4    AGREES      91      91      91        6        85     90 of 90   91        89/2      216    6/3    2472      9974     43.89
+  3.5     CERTIFIED BY STEP 4    AGREES      91      91      91        6        85     90 of 90   91        91/0      216    6/3    2468      9950     37.65
+  3.75    CERTIFIED BY STEP 4    AGREES      91      91      91        6        85     90 of 90   91        86/5      216    6/3    2468      9948     42.77
+  3.95    CERTIFIED BY STEP 4    AGREES      91      91      91        6        85     90 of 90   91        88/3      216    7/3    2472      9970     44.34
+  3.99    CERTIFIED BY STEP 4    AGREES      91      91      91        6        85     90 of 90   91        87/4      216    6/3    2468      9946     44.26
+  4.0     CERTIFIED BY STEP 4    AGREES      78      78      78        6        72     90 of 90   78        76/2      216    7/3    2470      9950     43.95
+  4.01    CERTIFIED BY STEP 4    AGREES      96      96      96        6        90     95 of 95   96        90/6      216    6/3    2600      10480    46.63
+  4.05    CERTIFIED BY STEP 4    AGREES      96      96      96        6        90     95 of 95   96        90/6      216    6/3    2600      10476    46.1
+  4.25    CERTIFIED BY STEP 4    AGREES      96      96      96        6        90     95 of 95   96        94/2      216    6/3    2608      10512    45.07
+  4.5     CERTIFIED BY STEP 4    AGREES      96      96      96        6        90     95 of 95   96        94/2      220    6/3    2604      10502    45.76
+  4.75    CERTIFIED BY STEP 4    AGREES      96      96      96        6        90     95 of 95   96        94/2      220    6/3    2606      10494    46.9
+  4.95    CERTIFIED BY STEP 4    AGREES      96      96      96        6        90     95 of 95   96        94/2      220    6/3    2604      10480    46.24
+  4.99    CERTIFIED BY STEP 4    AGREES      96      96      96        6        90     95 of 95   96        90/6      220    6/3    2604      10476    45.2
+  5.0     CERTIFIED BY STEP 4    AGREES      83      83      83        6        77     95 of 95   83        81/2      220    7/3    2606      10488    47.59
+  5.01    CERTIFIED BY STEP 4    AGREES      103     103     103       8        95     100 of 100 103       95/8      220    6/3    2736      11014    49.49
+  5.05    CERTIFIED BY STEP 4    AGREES      103     103     103       8        95     100 of 100 103       96/7      220    6/3    2738      11028    49.02
+  5.25    CERTIFIED BY STEP 4    AGREES      101     101     101       6        95     100 of 100 101       97/4      220    6/3    2740      11032    48.76
+  5.5     CERTIFIED BY STEP 4    AGREES      101     101     101       6        95     100 of 100 101       97/4      224    6/3    2738      11018    47.5
+  5.75    CERTIFIED BY STEP 4    AGREES      101     101     101       6        95     100 of 100 101       96/5      224    7/3    2738      11018    50.19
+  5.95    CERTIFIED BY STEP 4    AGREES      101     101     101       6        95     100 of 100 101       95/6      224    6/3    2734      11014    50.36
+  5.99    CERTIFIED BY STEP 4    AGREES      101     101     101       6        95     100 of 100 101       95/6      224    6/3    2734      11012    50.56
+  6.0     CERTIFIED BY STEP 4    AGREES      88      88      88        6        82     100 of 100 88        86/2      224    7/3    2736      11022    49.88
+  6.01    CERTIFIED BY STEP 4    AGREES      108     108     108       8        100    105 of 105 108       99/9      224    7/3    2868      11550    51.06
+  6.05    CERTIFIED BY STEP 4    AGREES      108     108     108       8        100    105 of 105 108       100/8     224    7/3    2870      11560    51.55
+
+In plain words: a second tool, written separately and built on a different library, counted the zeros of all 77 rows again and boxed each one. Every count, every cell and every box agrees with the first tool's.
+

@@ -1,0 +1,249 @@
+{
+ "code": {
+  "compare_sha256": "cfb8ad902dde328d2aca8e641b9d38d24cd84ddc1b4c7a272a897a4259bba34b",
+  "core_sha256": "b740c51a1db8cfe7220e1739bcd0d3f68b50b549889278b02e9caf20142b6d61",
+  "driver_sha256": "d12f019208883c082d1f68586a095e9f9db53ae9a2496cd1e3374be122d5d36e",
+  "tests_sha256": "046010443981724c309909458468edb1fe25940bd0d8df36fc87480c2c6b650e"
+ },
+ "compare_plants": {
+  "passed": true,
+  "tests": [
+   {
+    "detail": "[]",
+    "name": "control: the copy agrees with cert1's row",
+    "pass": true
+   },
+   {
+    "detail": "('DIFFERS', ['p -3.05: certified count: step 4 58, cert1 57', 'p -3.05: cell [1, 2] count: step 4 3, cert1 2'])",
+    "name": "a cell count off by one is caught",
+    "pass": true
+   },
+   {
+    "detail": "('DIFFERS', ['p -3.05: cell [0, 3] winding: step 4 -1, cert1 0'])",
+    "name": "a cell winding off by one is caught",
+    "pass": true
+   },
+   {
+    "detail": "('DIFFERS', ['p -3.05: cell [0, 0] pole word: step 4 absent, cert1 present'])",
+    "name": "a changed pole word is caught",
+    "pass": true
+   },
+   {
+    "detail": "('DIFFERS', ['p -3.05: step 4 square 5 in cell [1, 2] meets 0 cert1 boxes of its cell (must be exactly 1); square units [-973024189963855144586659726900317738369424463884462952969791285268677138579456, -973024189963855144385792471367943953926679202341817627654515911045828034166784, -369045206714039158690388226323685999135044546270284895664633940097366419832832, -36904520671403915848952097079131221",
+    "name": "a square moved by 2^-50 is caught",
+    "pass": true
+   },
+   {
+    "detail": "('DIFFERS', ['p -3.05: cert1 box 9 in cell [2, 0] is met by 0 step 4 squares (must be exactly 1); box units [-866176527035568615203308763979779315675419513272679835250458774682761118944328, -866176527035568615190754560509005954147747934426264502418254063793833049918536, -2331424225612799045941649483488400782620381029925490631619329144166165998056219, -2331424225612799045929095280017627421092709451",
+    "name": "a missing square is caught",
+    "pass": true
+   },
+   {
+    "detail": "('DIFFERS', ['p -3.05: step 4 square 2 in cell [1, 4] meets a cert1 box of another cell', 'p -3.05: step 4 square 2 in cell [1, 4] meets 0 cert1 boxes of its cell (must be exactly 1); square units [-1001431638190623019231254540544361542846319582326397040717054168751239583498240, -1001431638190623019030387285011987758403574320783751715401778794528390479085568, 23395591624901050841641407209203172898",
+    "name": "a square filed under the wrong cell is caught",
+    "pass": true
+   },
+   {
+    "detail": "('DIFFERS', ['p -3.05: box winding: step 4 8, cert1 7'])",
+    "name": "a box winding off by one is caught",
+    "pass": true
+   },
+   {
+    "detail": "('DIFFERS', ['p -3.05: cell [2, 1] count: step 4 1, cert1 2'])",
+    "name": "a change on cert1's side is caught too",
+    "pass": true
+   },
+   {
+    "detail": "NOT REACHED",
+    "name": "a row step 4 did not certify reads NOT REACHED, never AGREES",
+    "pass": true
+   }
+  ]
+ },
+ "errors": [],
+ "inclusion": {
+  "checks": 20020,
+  "closest": 0.9996542312678801,
+  "first_misses": [],
+  "misses": 0,
+  "models": 308,
+  "rows": 77,
+  "unusable": 0
+ },
+ "known": {
+  "passed": true,
+  "tests": [
+   {
+    "detail": "(True, [3, 0], [])",
+    "name": "KA1 three zeros over 2^u - 1, two stacked cells: counts 3 and 0",
+    "pass": true
+   },
+   {
+    "detail": "(True, [1, 1, 1], 'present', [])",
+    "name": "KA2 one term of Phi (n = 4, p = 3/2): counts 1, 1, 1 with the pole shown present",
+    "pass": true
+   },
+   {
+    "detail": "(True, [1, 1], [])",
+    "name": "KA3 2^u - 3, two stacked cells: counts 1 and 1, both zeros found by the search",
+    "pass": true
+   },
+   {
+    "detail": "(True, 2, [])",
+    "name": "KA4 u^2 + 1 on [-2, 2]^2: count 2",
+    "pass": true
+   },
+   {
+    "detail": "(True, -1, [])",
+    "name": "KA5 1/(2^u - 1): winding -1, one pole, count 0",
+    "pass": true
+   },
+   {
+    "detail": "(True, [1, 0, 0, 0], [])",
+    "name": "KA6 (1 + i) u on four cells: the zero counted in its own cell only",
+    "pass": true
+   },
+   {
+    "detail": "an edge patch was rebuilt 44 times and a piece's enclosure still does not sit in a sector: a zero, a pole or a site of the function on or very near the edge",
+    "name": "an edge along the real axis through the zero 1/4 refuses",
+    "pass": true
+   },
+   {
+    "detail": "an edge patch was rebuilt 44 times and a piece's enclosure still does not sit in a sector: a zero, a pole or a site of the function on or very near the edge",
+    "name": "an edge along x = 1/4 through the zero refuses",
+    "pass": true
+   },
+   {
+    "detail": "an edge patch was halved 44 times (size): a zero, a pole or a site of the function on or very near the edge",
+    "name": "an edge through the pole of 1/(2^u - 1) refuses",
+    "pass": true
+   },
+   {
+    "detail": "[\"horizontal edge (0,1) refused: an edge patch was rebuilt 44 times and a piece's enclosure still does not sit in a sector: a zero, a pole or a site of the function on or very near the edge\", '2 cells not certified']",
+    "name": "a grid whose row cut runs through a zero is not certified",
+    "pass": true
+   },
+   {
+    "detail": "an edge patch was halved 44 times (size): a zero, a pole or a site of the function on or very near the edge",
+    "name": "Phi, p = 3: the edge Im u = 0 from -15.5 to -14.5, through its real zero, refuses",
+    "pass": true
+   },
+   {
+    "detail": "K(X) is not inside X",
+    "name": "a square round no zero fails (Phi, p = -3.05, u = 1 + i)",
+    "pass": true
+   },
+   {
+    "detail": "K(X) is not inside X",
+    "name": "a square round no zero fails (KA1 at 0.4 - 0.4i)",
+    "pass": true
+   },
+   {
+    "detail": "the derivative's midpoint is 0",
+    "name": "a square holding two zeros 1/1000 apart fails, centred between them",
+    "pass": true
+   },
+   {
+    "detail": "K(X) is not inside X",
+    "name": "a square holding two zeros fails, centred off their midpoint",
+    "pass": true
+   },
+   {
+    "detail": "{'contraction_log2': -2.534215699515509}",
+    "name": "control: a small square round one of the two zeros succeeds",
+    "pass": true
+   },
+   {
+    "detail": "K(X) is not inside X",
+    "name": "a square on a double zero fails, centred on it",
+    "pass": true
+   },
+   {
+    "detail": "K(X) is not inside X",
+    "name": "a square on a double zero fails, centred off it",
+    "pass": true
+   },
+   {
+    "detail": "(False, False, 'K(X) is inside the Arb square X but not strictly inside the recorded square of half-width 2^-60')",
+    "name": "a zero at 2^-60 (1 + 2^-31) on the real axis, outside the recorded square but inside Arb's rounded-up one, fails",
+    "pass": true
+   },
+   {
+    "detail": "(True, True, {'contraction_log2': nan})",
+    "name": "control: a zero at 2^-60 (1 - 2^-31) on the real axis, just inside the recorded square of half-width 2^-60, succeeds",
+    "pass": true
+   },
+   {
+    "detail": "(False, False, 'K(X) is inside the Arb square X but not strictly inside the recorded square of half-width 2^-60')",
+    "name": "a zero at 2^-60 (1 + 2^-31) on the imaginary axis, outside the recorded square but inside Arb's rounded-up one, fails",
+    "pass": true
+   },
+   {
+    "detail": "(True, True, {'contraction_log2': nan})",
+    "name": "control: a zero at 2^-60 (1 - 2^-31) on the imaginary axis, just inside the recorded square of half-width 2^-60, succeeds",
+    "pass": true
+   },
+   {
+    "detail": "['proven squares 1, count 2']",
+    "name": "a cell holding two zeros with one square and no search is not certified",
+    "pass": true
+   },
+   {
+    "detail": "['proven squares 1, count 2']",
+    "name": "the same zero from two starting points is counted once (overlapping squares)",
+    "pass": true
+   },
+   {
+    "detail": "('undecided', 'the ball for Q_n holds 0')",
+    "name": "a site where Q_n is 0 to 900 bits but p is not whole is undecided",
+    "pass": true
+   },
+   {
+    "detail": "['the pole site is undecided (planted)']",
+    "name": "an undecided site leaves its cell and the grid not certified",
+    "pass": true
+   },
+   {
+    "detail": "[3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]",
+    "name": "whole p = 3: the sites n = 3 to 15, k = 0 are absent by exact arithmetic, n = 0, 1, 2 present",
+    "pass": true
+   },
+   {
+    "detail": "('present', 'the ball for Q_n excludes 0')",
+    "name": "whole p = 3, k = 1: the site is present (ball)",
+    "pass": true
+   }
+  ]
+ },
+ "mp3_first_part": "PASS",
+ "mp3_second_part": "PASS",
+ "planted_model_fault": [
+  {
+   "checks": 42,
+   "misses": 34,
+   "p": "-3.05"
+  },
+  {
+   "checks": 42,
+   "misses": 33,
+   "p": "3.0"
+  },
+  {
+   "checks": 42,
+   "misses": 33,
+   "p": "6.05"
+  }
+ ],
+ "seconds": 157.2,
+ "size": "large",
+ "tail": {
+  "checks": 16632,
+  "first_violations": [],
+  "invalid": 0,
+  "min_ratio": 1.003740581429047,
+  "rows": 77,
+  "violations": 0
+ },
+ "unread": 0,
+ "wrong_code": 0
+}

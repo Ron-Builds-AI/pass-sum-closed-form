@@ -1,0 +1,193 @@
+{
+ "MP1": "PASS",
+ "MP2": "PASS",
+ "MP3": "PASS",
+ "code": {
+  "core_sha256": "fe37ffab3769bca01d27b37fc450b566c049744ea2c89daa6c8d04762b7d20ac",
+  "tests_sha256": "3db3afa2e1245415683f6760e4eedaccc2846693dfb9eef90f2559cc1328b1f4"
+ },
+ "errors": {},
+ "inclusion": {
+  "checks": 42244,
+  "first_misses": [],
+  "misses": 0,
+  "unread": []
+ },
+ "known": {
+  "passed": true,
+  "tests": [
+   {
+    "box_winding": 1,
+    "boxes": 3,
+    "certified": true,
+    "counts": [
+     3,
+     0
+    ],
+    "expected": [
+     3,
+     0
+    ],
+    "name": "KA1 three zeros, one pole per cell",
+    "passed": true,
+    "reasons": [],
+    "seconds": 0.5
+   },
+   {
+    "box_winding": 4,
+    "boxes": 5,
+    "certified": true,
+    "counts": [
+     1,
+     3,
+     1
+    ],
+    "expected": [
+     1,
+     3,
+     1
+    ],
+    "name": "KA2 one term of Phi (n = 6, p = 5/2)",
+    "passed": true,
+    "reasons": [],
+    "seconds": 0.6
+   },
+   {
+    "box_winding": 2,
+    "boxes": 2,
+    "certified": true,
+    "counts": [
+     1,
+     1
+    ],
+    "expected": [
+     1,
+     1
+    ],
+    "name": "KA3 an exponential, two zeros",
+    "passed": true,
+    "reasons": [],
+    "seconds": 0.4
+   },
+   {
+    "box_winding": 1,
+    "boxes": 2,
+    "certified": true,
+    "counts": [
+     2
+    ],
+    "expected": [
+     2
+    ],
+    "name": "KA4 a zero, an exponential zero and a pole together",
+    "passed": true,
+    "reasons": [],
+    "seconds": 0.5
+   },
+   {
+    "box_winding": 1,
+    "boxes": 1,
+    "certified": true,
+    "counts": [
+     1
+    ],
+    "expected": [
+     1
+    ],
+    "name": "KA5 every quadrant change at a corner (the corner steps carry the whole winding)",
+    "passed": true,
+    "reasons": [],
+    "seconds": 0.0
+   }
+  ]
+ },
+ "negatives": {
+  "passed": true,
+  "tests": [
+   {
+    "detail": "edge refused: a piece of length under 2^-90 still holds 0 in its enclosure (a zero, a pole or a site of the function on or extremely near the edge)",
+    "name": "an edge along y = 0 through the zero 1/4 refuses",
+    "passed": true
+   },
+   {
+    "detail": "edge refused: a piece of length under 2^-90 still holds 0 in its enclosure (a zero, a pole or a site of the function on or extremely near the edge)",
+    "name": "an edge along x = 1/4 through the zero 1/4 refuses",
+    "passed": true
+   },
+   {
+    "detail": "edge refused: more than 48 halvings of a patch (a zero, a pole or a site of the function on or extremely near the edge)",
+    "name": "Phi, p = 3: an edge along the real axis through its real zero refuses",
+    "passed": true
+   },
+   {
+    "detail": "cells do not add up to the box (sum of counts None, box winding 1, poles 0); 2 cells not certified: cell (0,0): edge refused: a piece of length under 2^-90 still holds 0 in its enclosure (a zero, a pole or a site of the function on or extremely near the edge); cell (0,1): edge refused: a piece of le",
+    "name": "a cell boundary through a zero: the grid is not certified",
+    "passed": true
+   },
+   {
+    "detail": "{'k2_bits': -14, 'R': 7922671221168534001534504958401360953684273781844605256361672640062, 'w': 110427941548649020598956093796432407239217743554726184882600387580788736}",
+    "name": "Phi, p = -3.05: a box at u = 1 + i (no zero) fails",
+    "passed": true
+   },
+   {
+    "detail": "{'k2_bits': -3, 'R': 17249890580438366825456552718131361201235434784431573917960869108523333311, 'w': 113078212145816597093331040047546785012958969400039613319782796882727665664}",
+    "name": "KA1: a box at 0.4 - 0.4i (no zero) fails",
+    "passed": true
+   },
+   {
+    "detail": "{'error': 'a denominator ball holds 0'}",
+    "name": "a box holding two zeros 1/1000 apart, centred at their midpoint, fails",
+    "passed": true
+   },
+   {
+    "detail": "{'k2_bits': 9, 'R': 1272129886640436717299974200534901331395788405750445649847556464930686238735473, 'w': 1809251394333065553493296640760748560207343510400633813116524750123642650624}",
+    "name": "a box holding two zeros 1/1000 apart, centred off their midpoint (f' not 0 there), fails",
+    "passed": true
+   },
+   {
+    "detail": "{'k2_bits': -1, 'R': 3882232320069692130432050172530826817003748796845842437278919875887107005, 'w': 7067388259113537318333190002971674063309935587502475832486424805170479104}",
+    "name": "control: a box of half-width 2^-14 round one of them succeeds",
+    "passed": true
+   },
+   {
+    "detail": "{'error': 'a denominator ball holds 0'}",
+    "name": "a box centred on a double zero fails",
+    "passed": true
+   },
+   {
+    "detail": "{'k2_bits': 7, 'R': 3105785856055753704345640138024661453602999037476673949823135900709683348577, 'w': 28269553036454149273332760011886696253239742350009903329945699220681916416}",
+    "name": "a box holding a double zero, centred 1/100000 off it, fails",
+    "passed": true
+   },
+   {
+    "detail": "{'error': 'half-width 1 units: 3w - w15 = 0 is not positive, no Cauchy bound'}",
+    "name": "a Krawczyk box of half-width 1 unit refuses without an exception",
+    "passed": true
+   },
+   {
+    "detail": "{'error': 'Y = 0: the proof needs Y nonzero'}",
+    "name": "a Krawczyk box whose Y is 0 is refused (the proof needs Y nonzero)",
+    "passed": true
+   },
+   {
+    "detail": "1 cells not certified: cell (0,0): proven boxes 1, certified count 2; the located list holds 1 zeros, the certified count is 2",
+    "name": "a cell holding two zeros with one listed is not certified",
+    "passed": true
+   },
+   {
+    "detail": "cells do not add up to the box (sum of counts None, box winding 2, poles None); 1 cells not certified: cell (0,0): pole at u=0 undecided",
+    "name": "an undecided pole leaves its cell not certified",
+    "passed": true
+   }
+  ]
+ },
+ "size": "large",
+ "tail": {
+  "checks": 4928,
+  "unread": [],
+  "violations": 0
+ },
+ "wall_s": 66.1,
+ "worst_tail_ratio": 1.017,
+ "wrong_code": []
+}

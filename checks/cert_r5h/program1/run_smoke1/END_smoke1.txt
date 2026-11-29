@@ -1,0 +1,1 @@
+PASSED 2026-11-28 22:23:44; smoke row p -3.05: CERTIFIED, certified count 57 (measured 57), cells 55 of 55, boxes 57 of 57; row file sha256 1d124c6be0c236ad; wall 19.5 s

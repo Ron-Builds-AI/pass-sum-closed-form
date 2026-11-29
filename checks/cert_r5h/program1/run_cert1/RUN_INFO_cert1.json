@@ -1,0 +1,25 @@
+{
+ "args": {
+  "battery_size": "large",
+  "cap_hours": 2.0,
+  "rows": "all",
+  "smoke_only": false,
+  "tag": "cert1",
+  "workers": 6
+ },
+ "started": "2026-11-28 22:23:44",
+ "tag": "cert1",
+ "versions": {
+  "backend": "python",
+  "core_sha256": "fe37ffab3769bca01d27b37fc450b566c049744ea2c89daa6c8d04762b7d20ac",
+  "core_version": "cert_core_2026-11-27 v2 (fix 1)",
+  "driver_sha256": "8e554bfc6933923f1a7cd16d73a1c3eac10337ecc2d1904758d50f8ef5fef335",
+  "inputs_sha256": {
+   "zero_map_2026-10-25.json": "5b58d9435fdbf9f404fc26849740e369eee8d59669c860cbc5a60968d6cde010",
+   "zeros_found_2026-11-27.csv": "ac854e4efe688d6a850962c69f1ed7c8db61bbf8965c436b87525757b9e20091"
+  },
+  "mpmath": "1.3.0",
+  "python": "3.14.5",
+  "tests_sha256": "3db3afa2e1245415683f6760e4eedaccc2846693dfb9eef90f2559cc1328b1f4"
+ }
+}
